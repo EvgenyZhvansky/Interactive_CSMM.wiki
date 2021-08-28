@@ -7,7 +7,7 @@
 # 1.	
 Download all files from https://github.com/EvgenyZhvansky/Interactive_CSMM in any directory 
 Choose the directory as a working directory in MATLAB (R2019b tested).
-
+![](https://user-images.githubusercontent.com/3882993/131227716-93b3f851-1fab-4a87-8065-58c10e78531b.png)
 
 # 2.	
 Run a script using CSMM command in the MATLAB console.
