@@ -16,15 +16,18 @@ Run a script using CSMM command in the MATLAB console.
 # 3.	
 Load .mat file data examples (https://yadi.sk/d/fswyNmd8taKGmw).
 You could prepare your own .mat file from the .imzML file as described in the [16](https://github.com/EvgenyZhvansky/Interactive_CSMM/wiki/Manual#16) section of this manual. 
+
 ![](https://user-images.githubusercontent.com/3882993/131262310-70c7276a-3388-48ac-a5f3-7a178f99c33e.png)
  
 
 # 4.	
 You will see black CSMM region and empty figures. To build CSMM you should set the first reference pixel by crosshair cursor (click any pixel from the black region). 
+
 ![](https://user-images.githubusercontent.com/3882993/131262347-ad3b80c3-8f1e-47c5-a4e4-c400ffbd8c5b.png)
  
 # 5.	
 You can see CSMM on the right panel on the top left figure; CSMM median smoothing on the top right figure. Map of the boundaries of homogeneous regions is on the bottom left figure, and the mass spectrum of the reference pixel is shown on the bottom right (displayed with chosen m/z binning) figure.
+
 ![](https://user-images.githubusercontent.com/3882993/131262373-ede42c8c-1959-45d9-b87e-f37e30e09867.png)
 
 # 6.	
@@ -44,7 +47,7 @@ If you press the Esc button, the previously downloaded .mat file will be loaded 
 
 # 8.	
 Annotation. 
-You can match the region ang the number, firstly enable saving mode. For this purpose check the box “Save”.
+You can match the region and the number, firstly enable saving mode. For this purpose check the box “Save”.
  
 ![](https://user-images.githubusercontent.com/3882993/131262475-1eadbeee-c974-4b23-b436-df699ab2fa58.png)
 
@@ -60,6 +63,7 @@ In the “Save” mode after any click at CSMM (choosing a new reference pixel) 
 	 —  X coordinate
 	 —  Y coordinate
 	 —  Screenshot image name (format:number of the click in current session, X,Y, .mat filename, saving data and time)
+
 ![](https://user-images.githubusercontent.com/3882993/131262545-ff834c38-7211-4e46-aee2-071778a19a1f.png) 
 
 # 11.	
