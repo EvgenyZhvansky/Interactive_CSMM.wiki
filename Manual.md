@@ -92,6 +92,10 @@ You can quit the program using “Exit” button. You may need to click anywhere
 # 16.	
 Create .mat file
 File imzml2mat.py must be in the containing an imzml file folder.The directory and its subdirectories should not contain any other imzml file.
+See the screencast of the creating .mat file here:
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=MVzY6GZDLbk"><img src="https://img.youtube.com/vi/MVzY6GZDLbk/0.jpg" alt="File preparation screencast"></a>
+</div>
 
 
 # 17.	
