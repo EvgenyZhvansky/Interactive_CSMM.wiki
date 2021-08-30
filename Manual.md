@@ -19,6 +19,7 @@ You could prepare your own .mat file from the .imzML file as described in the [1
 
 ![](https://user-images.githubusercontent.com/3882993/131262310-70c7276a-3388-48ac-a5f3-7a178f99c33e.png)
  
+You could load data from an open repository, e.g. [here](https://www.ebi.ac.uk/metabolights/MTBLS176/descriptors).
 
 # 4.	
 You will see black CSMM region and empty figures. To build CSMM you should set the first reference pixel by crosshair cursor (click any pixel from the black region). 
