@@ -14,7 +14,7 @@ Run a script using CSMM command in the MATLAB console.
 
 
 # 3.	
-Load .mat file data examples (https://yadi.sk/d/fswyNmd8taKGmw).
+Load .mat file data examples (https://disk.yandex.ru/d/YM13vh6ehGvcFQ).
 You could prepare your own .mat file from the .imzML file as described in the [16](https://github.com/EvgenyZhvansky/Interactive_CSMM/wiki/Manual#16) section of this manual. 
 
 ![](https://user-images.githubusercontent.com/3882993/131262310-70c7276a-3388-48ac-a5f3-7a178f99c33e.png)
