@@ -22,7 +22,7 @@ You could prepare your own .mat file from the .imzML file as described in the [1
 You could load data from an open repository, e.g. [here](https://www.ebi.ac.uk/metabolights/MTBLS176/descriptors).
 
 # 4.	
-You will see black CSMM region and empty figures. To build CSMM you should set the first reference pixel by crosshair cursor (click any pixel from the black region). 
+You will see a black CSMM region and empty figures. To build CSMM you should set the first reference pixel by crosshair cursor (click any pixel from the black region). 
 
 ![](https://user-images.githubusercontent.com/3882993/131262347-ad3b80c3-8f1e-47c5-a4e4-c400ffbd8c5b.png)
  
@@ -63,7 +63,7 @@ In the “Save” mode after any click at CSMM (choosing a new reference pixel) 
 	 —  assigned zone number
 	 —  X coordinate
 	 —  Y coordinate
-	 —  Screenshot image name (format:number of the click in current session, X,Y, .mat filename, saving data and time)
+	 —  Screenshot image name (format:number of the click in the current session, X,Y, .mat filename, saving data and time)
 
 ![](https://user-images.githubusercontent.com/3882993/131262545-ff834c38-7211-4e46-aee2-071778a19a1f.png) 
 
@@ -101,7 +101,7 @@ See the screencast of the creating .mat file here:
 
 # 17.	
 Open imzml2mat.py. The program asks to input a Z-coordinate. If you are going to process 3D imaging data, input the corresponding coordinate. If you have 2D data, input any, e.g. «1» or «0». 
-If you have input wrong Z-coordinate, the program offers you a list of possible values. After correct input and proper calculations the program outputs the full name of the created .mat file.
+If you have input the wrong Z-coordinate, the program offers you a list of possible values. After correct input and proper calculations the program outputs the full name of the created .mat file.
 
 
 # 18.	
